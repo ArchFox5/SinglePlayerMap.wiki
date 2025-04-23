@@ -1,0 +1,2 @@
+![image](https://github.com/user-attachments/assets/c97a44ee-bc6f-4adb-a567-c9f3774704f7)
+Here is the grey box currently for the single-player map. Right now, I'm having some trouble with the sizing of tunnels and doorways for the player to get through. I wanted the space to feel cramped and yet I don't want them to get suck on geometry. I'm also looking to get windows of sorts, if I can. 
