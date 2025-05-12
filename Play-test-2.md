@@ -1,0 +1,6 @@
+# Play test 2
+For one, I liked the 1-10 grading system as opposed to the 1-5, because it gave me a bit more information how how people felt about the level.
+![image](https://github.com/user-attachments/assets/604b9624-e853-44a5-86ea-f1e394b5287c)
+Having fixed the door problem, players could now get into the boss room. There were issues with there not being enough cover in the room, as well as the stairs being a little janky. This is tracks considering my history with stairs in the multiplayer maps, so that will definitely get changed. Personally, I found a lot of people completing the level very quickly, with the only delay being in killing the boss. I want to add another area, because I feel the opening section doesn't really count as a room fully. 
+![image](https://github.com/user-attachments/assets/94d85459-ef0f-4ff1-a272-3a260383ba5e)
+This was one of the lower ratings (This was not out of 10, clearly), and I felt like even this was too high a score. Considering everyone's love of the water at the beginning of the map, I think I want to include more ideas or movements that mimic that in some way. I want to include some more ideas for players to learn from, and I think creating another large area for them to do that in would help solve that issue for me.
