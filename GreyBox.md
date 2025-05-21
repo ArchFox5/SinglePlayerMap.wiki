@@ -10,3 +10,16 @@ At the moment, this is what the final boss room is looking like. Honestly, I thi
 ![image](https://github.com/user-attachments/assets/3432408c-de83-425b-9765-f5e6e95c5118)
 
 https://youtu.be/hJt1lZTwR6k
+
+## Lighting and Textures
+To be honest, I didn't really know what direction I was going with the lighting or textures. I had the themes I wanted, space ship and sort of abandoned, but I kept leaning into "Lab" aesthetics because that's simply what most of the WADs had. I had to be a little more creative when placing the textures to make sure it gave more... space vibes rather than lab. I think I did this well with the tables, it not only helped make an entry point for the player to get into a large room of enemies with, but it also helped serve as a reminder that there might not be the same gravity rules. Ignoring that the player, items and monsters are all on the ground.
+
+<img width="160" alt="{1479524D-3715-4A20-98F0-34341EFB4265}" src="https://github.com/user-attachments/assets/b565b212-0e74-4d46-b9de-c681b3efceef" />
+
+compared to before 
+<img width="522" alt="{B5E9A39B-4240-475D-9CBB-30003DB69CD4}" src="https://github.com/user-attachments/assets/70ce2ef2-a0e1-48ae-bbff-c6f446a43494" />
+
+
+
+
+
